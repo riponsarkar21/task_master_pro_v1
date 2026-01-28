@@ -1,0 +1,7 @@
+{
+  "name": "TaskMaster Pro",
+  "description": "A comprehensive office duty management system featuring shift scheduling, hierarchical goal tracking with nested tasks, a document knowledge base, and AI-powered study modules for continuous learning.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
